@@ -1,0 +1,44 @@
+[
+  {
+    "title": "The Future of Artificial Intelligence",
+    "speakers": ["Dr. Evelyn Reed"],
+    "category": ["AI", "Machine Learning"],
+    "duration": 60,
+    "description": "A deep dive into the next generation of AI, exploring advancements in neural networks and their potential impact on society and technology."
+  },
+  {
+    "title": "Modern JavaScript Frameworks in 2025",
+    "speakers": ["Alex Chen", "Brenda Diaz"],
+    "category": ["JavaScript", "Web Development"],
+    "duration": 60,
+    "description": "An overview of the latest trends in the JavaScript ecosystem. This talk compares the performance and features of the top frontend frameworks."
+  },
+  {
+    "title": "Cybersecurity in a Quantum World",
+    "speakers": ["Samuel Jones"],
+    "category": ["Security", "Quantum Computing"],
+    "duration": 60,
+    "description": "Exploring the threats that quantum computing poses to current encryption standards and the race to develop quantum-resistant cryptography."
+  },
+  {
+    "title": "Building Scalable Cloud-Native Applications",
+    "speakers": ["Maria Garcia"],
+    "category": ["Cloud", "DevOps", "Architecture"],
+    "duration": 60,
+    "description": "Best practices for designing and deploying microservices on a distributed cloud infrastructure for maximum scalability and resilience."
+  },
+  {
+    "title": "The Ethics of Data Science",
+    "speakers": ["Dr. Kenji Tanaka", "Fatima Al-Jamil"],
+    "category": ["Data Science", "Ethics"],
+    "duration": 60,
+    "description": "A critical discussion on the ethical responsibilities of data scientists, covering topics like bias in algorithms, data privacy, and societal impact."
+  },
+  {
+    "title": "Introduction to Augmented Reality with WebXR",
+    "speakers": ["Leo Rivera"],
+    "category": ["AR", "Web Development", "XR"],
+    "duration": 60,
+    "description": "Learn how to build immersive augmented reality experiences that run directly in a web browser using the WebXR API and modern web technologies."
+  }
+]
